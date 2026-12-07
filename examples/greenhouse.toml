@@ -1,0 +1,2 @@
+climate = { day_temperature = 24.0, night_temperature = 17.5, tolerance = 2.5 }
+irrigation = { moisture = { minimum = 35.0, maximum = 75.0 }, interval = 6.0 }
