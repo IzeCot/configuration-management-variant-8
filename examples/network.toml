@@ -1,0 +1,12 @@
+[server]
+port = 8080.0
+timeout = 7.5
+retries = 3.0
+
+[limits]
+connections = 100.0
+bandwidth = 50.0
+
+[health]
+interval = 2.5
+tolerance = 0.5

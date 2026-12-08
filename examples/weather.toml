@@ -1,0 +1,10 @@
+station_id = 8.0
+
+[sensor]
+temperature = 17.5
+error = 2.5
+threshold = 10.0
+
+[sensor.sampling]
+period = 0.5
+window = 3.0
