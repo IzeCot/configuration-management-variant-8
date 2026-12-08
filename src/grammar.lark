@@ -1,0 +1,23 @@
+start: declaration* value
+
+declaration: NAME ":=" value ";"
+?value: DECIMAL -> number
+      | dictionary
+      | "^(" expr ")"
+
+dictionary: "([" [pair ("," pair)* ","?] "])"
+pair: NAME ":" value
+
+?expr: expr "+" atom -> add
+     | atom
+?atom: EXPR_NUMBER -> number
+     | NAME -> reference
+     | NAME "(" [expr ("," expr)*] ")" -> call
+     | "(" expr ")"
+
+DECIMAL: /[+-]?\d+\.\d+/
+EXPR_NUMBER: /[+-]?\d+(\.\d+)?/
+NAME: /[a-z][a-z0-9_]*/
+
+%import common.WS
+%ignore WS

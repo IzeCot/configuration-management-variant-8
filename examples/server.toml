@@ -1,2 +1,0 @@
-server = { port = 8080.0, timeout = 35.0, limits = { connections = 100.0, retries = 3.0 } }
-monitoring = { interval = 5.0, deviation = 2.5 }
